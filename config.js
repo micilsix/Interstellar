@@ -1,7 +1,7 @@
 const config = {
   // Authentication
   // Enable password protection and configure authorized users.
-  challenge: true,
+  challenge: false,
   users: {
     interstellar: "password",
   },
